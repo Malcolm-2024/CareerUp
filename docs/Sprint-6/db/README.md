@@ -1,0 +1,1 @@
+The launcher imports final_schema.sql and final_seed.sql into a new careerup_final database on first start. Application demo data adds five role accounts and a future-dated sample opportunity. Existing Sprint 5 databases are never opened or changed. The matching runnable SQL lives in ../deliverables/db.

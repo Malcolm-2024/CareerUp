@@ -1,0 +1,461 @@
+{
+  "target": 40,
+  "total": 45,
+  "requirements": [
+    {
+      "role": "All Roles",
+      "requirement": "Account Registration",
+      "description": "Users, except system-created Administrators, can create an account using the appropriate account type. Employer-related and Career Advisor accounts may require additional verification or approval.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "A1",
+      "selected": true,
+      "demonstration": "Sign-in screen > Create an account. Create a Student account; then sign in."
+    },
+    {
+      "role": "All Roles",
+      "requirement": "Sign-in/Sign-out",
+      "description": "Users must sign in using valid credentials and may securely sign out when finished.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "A2",
+      "selected": true,
+      "demonstration": "Sign in with each demo role. Try a blank entry and wrong password. Sign out."
+    },
+    {
+      "role": "All Roles",
+      "requirement": "Profile Management",
+      "description": "Users can maintain profile information appropriate to their role, such as name, photo, organization or school affiliation, contact information, and other relevant information.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "A3",
+      "selected": true,
+      "demonstration": "Profile > edit your name, affiliation, photo link or bio > Save profile > refresh."
+    },
+    {
+      "role": "All Roles",
+      "requirement": "Notifications",
+      "description": "Users can view notifications related to posts, messages, applications, verification requests, comments, invitations, and other relevant system activity.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "A4",
+      "selected": true,
+      "demonstration": "Notifications > view updates after a message/application > Mark all as read > refresh."
+    },
+    {
+      "role": "All Roles",
+      "requirement": "Messaging",
+      "description": "Users may communicate with other users when permitted by their role and the type of interaction.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "A5",
+      "selected": true,
+      "demonstration": "Messages > choose an allowed recipient > Send message > switch accounts and reply."
+    },
+    {
+      "role": "Student",
+      "requirement": "Manage Student Profile and Portfolio",
+      "description": "A Student can maintain a professional profile containing information such as full name, school, major, graduation year, skills, interests, bio, and portfolio. The portfolio displays selected academic, research, creative, internship, and other professional work.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S1",
+      "selected": true,
+      "demonstration": "Student: Profile, Skills and My portfolio. Save changes and reopen them."
+    },
+    {
+      "role": "Student",
+      "requirement": "Create Portfolio Post",
+      "description": "A Student can create a media-based post showing a project or accomplishment. The post may include a 30-to-60-second video, images or other media, title, description, major or academic category, relevant skill tags, and an optional tagged company. The post becomes part of the Student's portfolio and may appear in the discovery feed.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S2",
+      "selected": true,
+      "demonstration": "Student: Create portfolio post > choose an image/video > enter title/description > Publish."
+    },
+    {
+      "role": "Student",
+      "requirement": "Browse and Interact With Discovery Feed",
+      "description": "A Student can browse a vertically scrolling feed of other students' project posts and professional content, filter or explore content by discipline or interests, and like, comment on, save, or share appropriate posts. This provides the social-media-style experience described for CareerUp.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S3",
+      "selected": true,
+      "demonstration": "Student: Discover > search > Like, Comment, Save and Share a published project."
+    },
+    {
+      "role": "Student",
+      "requirement": "Manage Professional Network and Content Discovery",
+      "description": "A Student can search for and view other students, companies, project content, majors, and skill-related content. The Student can save interesting content or companies and use CareerUp as a career-focused alternative to traditional social media.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S4",
+      "selected": true,
+      "demonstration": "Student: search Discover by author, major or skill; Explore companies; open company work; Saved projects."
+    },
+    {
+      "role": "Student",
+      "requirement": "Apply for Job or Internship",
+      "description": "A Student can view an employment opportunity and submit an application through CareerUp. Rather than relying only on a traditional resume, the Student can select one or more portfolio posts as application credentials along with any other required application information.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S5",
+      "selected": true,
+      "demonstration": "Student: Jobs & applications > check portfolio projects > Apply with portfolio."
+    },
+    {
+      "role": "Student",
+      "requirement": "Manage Applications",
+      "description": "A Student can view submitted applications, their status, the employer involved, attached portfolio content, and any messages or invitations associated with the application.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S6",
+      "selected": true,
+      "demonstration": "Student: Applications > view employer, attached projects and saved status; review Invitations and Messages."
+    },
+    {
+      "role": "Student",
+      "requirement": "Participate in Verified Collaboration",
+      "description": "A Student can tag a company in a post describing work completed for an internship, research partnership, sponsored project, or similar activity. The system sends a verification request to the company, and the post displays a Verified Collaboration indicator if the company approves it.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S7",
+      "selected": true,
+      "demonstration": "Student: My portfolio > choose a company > Save project details. Company approves; student sees verified status."
+    },
+    {
+      "role": "Student",
+      "requirement": "Communicate With Recruiters",
+      "description": "A Student can receive and respond to recruiter messages, requests for additional information, and invitations to apply for jobs or internships.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S8",
+      "selected": true,
+      "demonstration": "Student: Messages > reply to a recruiter. Invitations links to the specific opportunity."
+    },
+    {
+      "role": "Student",
+      "requirement": "Manage Skill Tags",
+      "description": "A Student can associate approved skill tags with profile information and portfolio posts so recruiters can discover the Student based on demonstrated skills.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "S9",
+      "selected": true,
+      "demonstration": "Student: Skills > Add skill. My portfolio > select project skills > Save project details."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Search and Discover Students",
+      "description": "A Recruiter can search the student population and discovery feed using criteria such as major, academic discipline, graduation year, specific skill tags, school, and verified collaboration status.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R1",
+      "selected": true,
+      "demonstration": "Recruiter: Find talent > combine major, skill, graduation year and verified-collaboration filters."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Review Student Portfolio",
+      "description": "A Recruiter can open a Student's profile and review project reels, portfolio posts, skills, verified collaborations, academic information, and other approved professional information.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R2",
+      "selected": true,
+      "demonstration": "Recruiter: Find talent or Applications > Review portfolio > inspect published project media."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Post Job or Internship",
+      "description": "A Recruiter can create and publish employment opportunities containing information such as title, description, required or preferred skills, academic disciplines, location, employment type, and application deadline.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R3",
+      "selected": true,
+      "demonstration": "Recruiter: Create opportunity > title, description, skills, disciplines, location, type and deadline > Publish."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Invite Student to Apply",
+      "description": "After discovering a promising Student, a Recruiter can send an invitation encouraging that Student to apply for a specific opportunity. The invitation links the Student directly to the opportunity.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R4",
+      "selected": true,
+      "demonstration": "Recruiter: Invitations > choose student and your opportunity > invite. Student opens the linked opportunity."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Review and Manage Applications",
+      "description": "A Recruiter can review applications for company opportunities, including the Student's attached portfolio posts, profile, skills, and other application materials. The Recruiter can update application status and maintain notes or decisions as appropriate.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R5",
+      "selected": true,
+      "demonstration": "Recruiter: Applications > Review portfolio > choose next stage and private notes > Update status."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Communicate With Candidates",
+      "description": "A Recruiter can send and receive direct messages with Students regarding opportunities, applications, portfolio work, interviews, or other recruiting matters.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R6",
+      "selected": true,
+      "demonstration": "Recruiter: Messages > choose a student > send a recruiting message; read the reply."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Save or Shortlist Candidates",
+      "description": "A Recruiter can save promising Students or add them to candidate lists for future review without immediately inviting them to apply.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R7",
+      "selected": true,
+      "demonstration": "Recruiter: Find talent > Save candidate > Shortlist > search for that student."
+    },
+    {
+      "role": "Recruiter",
+      "requirement": "Manage Recruiting Activity",
+      "description": "A Recruiter can view active and expired opportunities, invited Students, applicants, candidate status, and other recruiting activity associated with the company.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "R8",
+      "selected": true,
+      "demonstration": "Recruiter: Recruiting activity > view opportunities, deadlines, stages, applicant and invitation counts."
+    },
+    {
+      "role": "Company Representative",
+      "requirement": "Manage Company Profile",
+      "description": "A Company Representative can maintain the organization's official CareerUp page, including company name, industry, description, logo, website information, locations, and information about company culture.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "C1",
+      "selected": true,
+      "demonstration": "Company: Company profile > edit company details, logo link, industry and culture > Save company profile."
+    },
+    {
+      "role": "Company Representative",
+      "requirement": "Verify Student Collaboration",
+      "description": "When a Student tags the company in a project or internship post, the Company Representative can review the content and approve or reject the verification request. Approved content receives a Verified Collaboration indicator.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "C2",
+      "selected": true,
+      "demonstration": "Company: Verification requests > Review this request > approve or reject a pending company-tagged post."
+    },
+    {
+      "role": "Company Representative",
+      "requirement": "Manage Collaborative Showcases",
+      "description": "A Company Representative can view verified Student posts associated with the company and select appropriate verified content to appear on the company's CareerUp page as examples of internships, projects, research, or student collaboration.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "C3",
+      "selected": true,
+      "demonstration": "Company: Showcase > select approved work. Student: Explore companies > View company posts and verified work."
+    },
+    {
+      "role": "Company Representative",
+      "requirement": "Publish Company Content",
+      "description": "A Company Representative can publish media-based posts that introduce the company, highlight workplace culture, showcase projects, describe student programs, or provide other career-related information for Students.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "C4",
+      "selected": true,
+      "demonstration": "Company: Company posts > publish a title, description and HTTPS media link. Student opens that company\u2019s work."
+    },
+    {
+      "role": "Company Representative",
+      "requirement": "Manage Company Recruiting Team",
+      "description": "A Company Representative can view Recruiters associated with the company and request or manage approved Recruiter access according to company policy.",
+      "status": "Not claimed toward the target",
+      "evidence": [],
+      "id": "C5",
+      "selected": false,
+      "demonstration": "Recruiter membership and access administration are not part of the selected demonstration."
+    },
+    {
+      "role": "Company Representative",
+      "requirement": "View Company Engagement",
+      "description": "A Company Representative can view information about interactions with the company's profile and content, such as student views, saves, verified collaborations, or other approved engagement statistics.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "C6",
+      "selected": true,
+      "demonstration": "Company: Engagement > inspect database-derived collaboration and recruiting statistics."
+    },
+    {
+      "role": "Company Representative",
+      "requirement": "Respond to Company-Related Reports",
+      "description": "A Company Representative can review notifications concerning company content, verification requests, or issues requiring a response and communicate with CareerUp staff when necessary.",
+      "status": "Not claimed toward the target",
+      "evidence": [],
+      "id": "C7",
+      "selected": false,
+      "demonstration": "A dedicated company report-response workflow is not part of the selected demonstration."
+    },
+    {
+      "role": "Career Advisor",
+      "requirement": "Review Student Career Profile",
+      "description": "A Career Advisor can view the CareerUp profile and portfolio of Students who have authorized or been assigned to the Advisor and review information such as major, graduation year, skills, portfolio content, and career interests.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "V1",
+      "selected": true,
+      "demonstration": "Advisor: Assigned students > View career profile > review the student\u2019s profile and portfolio."
+    },
+    {
+      "role": "Career Advisor",
+      "requirement": "Provide Portfolio Feedback",
+      "description": "A Career Advisor can provide private feedback on a Student's portfolio, including recommendations concerning project descriptions, skill tags, media presentation, professional appearance, and portfolio completeness.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "V2",
+      "selected": true,
+      "demonstration": "Advisor: Give feedback > choose an assigned student and project > save. Student: Recommendations."
+    },
+    {
+      "role": "Career Advisor",
+      "requirement": "Recommend Opportunities",
+      "description": "A Career Advisor can search available jobs and internships and recommend appropriate opportunities to Students based on their academic background, skills, portfolio work, and career interests.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "V3",
+      "selected": true,
+      "demonstration": "Advisor: Recommendations > choose an assigned student > Job or internship > select opportunity > send."
+    },
+    {
+      "role": "Career Advisor",
+      "requirement": "Recommend Portfolio Content",
+      "description": "A Career Advisor can suggest that a Student highlight particular class projects, research, internship work, or other accomplishments and identify missing areas that could strengthen the Student's professional profile.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "V4",
+      "selected": true,
+      "demonstration": "Advisor: Recommendations > Portfolio guidance > enter specific project advice > send."
+    },
+    {
+      "role": "Career Advisor",
+      "requirement": "Monitor Student Career Activity",
+      "description": "A Career Advisor can review appropriate career-development information for assigned Students, such as portfolio completion, applications submitted, recruiter invitations, and opportunity engagement.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "V5",
+      "selected": true,
+      "demonstration": "Advisor: Student activity > inspect portfolio, application and invitation counts for assigned students."
+    },
+    {
+      "role": "Career Advisor",
+      "requirement": "Communicate With Students",
+      "description": "A Career Advisor can send career-related messages, recommendations, reminders, and feedback to Students through CareerUp.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "V6",
+      "selected": true,
+      "demonstration": "Advisor: Messages > choose an assigned student > send advice or a reminder. Student reads it."
+    },
+    {
+      "role": "Career Advisor",
+      "requirement": "Identify Students Needing Assistance",
+      "description": "A Career Advisor can search or filter assigned Students to identify those with incomplete profiles, limited portfolio activity, few applications, or other indicators that career-development assistance may be useful.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "V7",
+      "selected": true,
+      "demonstration": "Advisor: Student activity > check the incomplete-portfolio/no-applications filter; search a student name."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Manage User Accounts",
+      "description": "An Administrator can search for users and activate, deactivate, suspend, or ban accounts when necessary.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "M1",
+      "selected": true,
+      "demonstration": "Administrator: Manage users > search an account > Change status > activate, deactivate, suspend or ban."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Manage Company Accounts",
+      "description": "An Administrator can review company registration information, approve or deactivate company accounts, and manage company verification status.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "M2",
+      "selected": true,
+      "demonstration": "Administrator: Companies > approve, reject or suspend a company > refresh."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Manage Roles and Permissions",
+      "description": "An Administrator can manage system roles and permissions for Students, Recruiters, Company Representatives, Career Advisors, and administrative staff.",
+      "status": "Not claimed toward the target",
+      "evidence": [],
+      "id": "M3",
+      "selected": false,
+      "demonstration": "Role and permission administration is not part of the selected demonstration. Existing roles remain enforced."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Manage Skills and Academic Categories",
+      "description": "An Administrator can create, update, merge, or deactivate standardized skill tags, majors, disciplines, industries, and other categories used for discovery and recruiting.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "M4",
+      "selected": true,
+      "demonstration": "Administrator: Categories > add a skill/major/industry; rename or deactivate an existing category."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Moderate Posts and Social Content",
+      "description": "An Administrator can review reported project posts, videos, comments, profiles, messages, and other system content and take appropriate action when content violates platform policies.",
+      "status": "Not claimed toward the target",
+      "evidence": [],
+      "id": "M5",
+      "selected": false,
+      "demonstration": "Post visibility controls exist, but moderation across comments, messages and profiles is not claimed."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Manage Employment Content",
+      "description": "An Administrator can review reported or questionable job and internship listings and remove fraudulent, inappropriate, expired, or prohibited opportunities.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "M6",
+      "selected": true,
+      "demonstration": "Administrator: Content moderation > find a JOB > close or remove it. Student confirms it is absent from open opportunities."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Manage Reported Activity",
+      "description": "An Administrator can review user reports concerning harassment, fraudulent recruiters, false company claims, inappropriate content, or other platform concerns and document administrative actions.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "M7",
+      "selected": true,
+      "demonstration": "Student: Discover > Report > enter a reason > Submit report. Then Administrator: Reports > choose status > record action taken."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Generate Analytics and Reports",
+      "description": "An Administrator can generate reports concerning users, majors, skills, companies, project posts, applications, recruiter activity, verified collaborations, and other platform activity.",
+      "status": "Implemented; rehearse the listed demonstration",
+      "evidence": [],
+      "id": "M8",
+      "selected": true,
+      "demonstration": "Administrator: Analytics > inspect platform counts > Download report (CSV)."
+    },
+    {
+      "role": "Administrator",
+      "requirement": "Manage System Configuration",
+      "description": "An Administrator can maintain system-wide settings such as media requirements, application statuses, account policies, reporting options, and other configurable platform rules.",
+      "status": "Not claimed toward the target",
+      "evidence": [],
+      "id": "M9",
+      "selected": false,
+      "demonstration": "Limited text settings exist; complete platform configuration is not claimed."
+    }
+  ],
+  "minimum_completed": 36,
+  "selected_count": 40,
+  "selected_percentage": 88.9,
+  "source": "Official-System-Requirements.docx",
+  "official_source_verified_identical": true
+}

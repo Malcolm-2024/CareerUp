@@ -1,0 +1,13 @@
+import React,{useState,useEffect} from 'react';
+import {request} from './requests.js';
+export default function PostActions({id}) {
+  const [data,setData]=useState(null),[open,setOpen]=useState(false),[error,setError]=useState(''),[busy,setBusy]=useState(false),[content,setContent]=useState(''),[reporting,setReporting]=useState(false),[reason,setReason]=useState(''),[notice,setNotice]=useState('');
+  useEffect(()=>{let current=true;request('/final/social/'+id).then(d=>{if(current)setData(d);}).catch(()=>{});return()=>{current=false;};},[id]);
+  async function load(){setData(await request('/final/social/'+id));}
+  async function act(type){if(busy)return;setBusy(true);setError('');try{const t=await request('/auth/csrf');await request(type==='REPORT'?'/final/reports':'/final/social/'+id,{method:'POST',headers:{'Content-Type':'application/json',[t.headerName]:t.token},body:JSON.stringify(type==='REPORT'?{targetType:'POST',targetId:id,reason}:{type,content})});if(type==='REPORT'){setReporting(false);setReason('');setNotice('Report submitted for administrator review.');}if(type==='COMMENT')setContent('');await load();}catch(e){setError(e.message);}finally{setBusy(false);}}
+  return <div style={{padding:'12px 20px',borderTop:'1px solid #85809630'}}>
+    <div style={{display:'flex',gap:16,flexWrap:'wrap'}}><button disabled={busy} aria-pressed={data?.liked||false} onClick={()=>act('LIKE')}>{data?.liked?'♥ Liked':'♡ Like'}{data?' · '+data.likes:''}</button><button onClick={async()=>{setOpen(!open);try{await load();}catch(e){setError(e.message);}}}>Comments</button><button disabled={busy} aria-pressed={data?.saved||false} onClick={()=>act('SAVE')}>{data?.saved?'Saved':'Save'}</button><button onClick={async()=>{try{await navigator.clipboard.writeText(location.origin+'/#STUDENT?post='+id);await act('SHARE');}catch{setError('Unable to copy. You can share this project title with another CareerUp user.');}}}>Share</button><button onClick={()=>setReporting(!reporting)}>Report</button></div>
+    {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}{reporting&&<form onSubmit={e=>{e.preventDefault();act('REPORT');}}><label className="final-field">Reason for report<textarea required maxLength={2000} value={reason} onChange={e=>setReason(e.target.value)}/></label><button disabled={busy}>Submit report</button></form>}
+    {open&&<><div>{data?.comments.map(c=><p key={c.id}><strong>{c.name}</strong> {c.content}</p>)}</div><form onSubmit={e=>{e.preventDefault();act('COMMENT');}}><label className="final-field">Add a comment<input required maxLength={2000} value={content} onChange={e=>setContent(e.target.value)}/></label><button disabled={busy}>Post comment</button></form></>}
+  </div>;
+}

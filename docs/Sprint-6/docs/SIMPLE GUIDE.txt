@@ -1,0 +1,1 @@
+Read CareerUp-Final-Walkthrough.pdf. Phone-Guide.html has the same reading notes in a responsive layout. Use-Case-Checklist.csv records all 45 requirements and identifies the selected 40.

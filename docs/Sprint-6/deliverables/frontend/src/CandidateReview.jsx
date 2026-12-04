@@ -1,0 +1,8 @@
+import React,{useState} from 'react';
+import {request} from './requests.js';
+export default function CandidateReview({id}) {
+ const [data,setData]=useState(null),[error,setError]=useState(''),[saved,setSaved]=useState(false),[busy,setBusy]=useState(false);
+ async function open(){setBusy(true);setError('');try{setData(await request('/final/candidates/'+id));}catch(e){setError(e.message);}finally{setBusy(false);}}
+ async function save(){setBusy(true);setError('');try{const t=await request('/auth/csrf');await request('/final/shortlist/'+id,{method:'POST',headers:{[t.headerName]:t.token}});setSaved(true);}catch(e){setError(e.message);}finally{setBusy(false);}}
+ return <div><div style={{display:'flex',gap:12,flexWrap:'wrap',marginTop:15}}><button className="profile-button" disabled={busy} onClick={open}>Review portfolio</button><button className="profile-button" disabled={busy||saved} onClick={save}>{saved?'Candidate saved':'Save candidate'}</button></div>{error&&<p role="alert">{error}</p>}{data&&<section aria-label={'Portfolio for '+data.student.name}><button onClick={()=>setData(null)}>Close portfolio</button>{data.posts.length===0?<p>No published projects yet.</p>:data.posts.map(p=><article key={p.id} className="final-card" style={{marginTop:16}}><h3>{p.title}</h3>{p.media_type==='VIDEO'?<video src={p.media_url} controls preload="metadata" style={{width:'100%',maxHeight:320}}/>:p.media_url&&<img src={p.media_url} alt={p.title} loading="lazy" style={{width:'100%',maxHeight:320,objectFit:'contain'}}/>}<p>{p.description}</p>{p.verification_status==='APPROVED'&&<strong>Verified collaboration</strong>}</article>)}</section>}</div>;
+}

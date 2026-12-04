@@ -1,0 +1,3 @@
+CareerUp final project preview
+40 selected / 45 official table-listed use cases. Minimum: 36.
+Separate careerup_final database. No GitHub push.

@@ -1,0 +1,1 @@
+This final preview already includes the corrected launcher and a pinned MySQL 8.4 runtime. No separate Sprint 5 launcher patch is needed. Use .local/IntelliJ MySQL Connection.txt after starting.

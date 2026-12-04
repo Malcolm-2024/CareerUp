@@ -1,0 +1,1 @@
+Edit frontend/src and backend/src under THIS deliverables folder. Rebuild after editing. Do not edit generated assets in frontend/dist or backend/target. Do not edit the accidental $teamClone folder. Keep .local private. No push has been performed.
