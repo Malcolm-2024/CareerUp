@@ -20,3 +20,6 @@ team-change.bundle
 
 # Bundled runtime ships in the ZIP, not Git history.
 /tools/
+
+# Small bootstrap executable is required by Git checkouts.
+!/CareerUp.exe

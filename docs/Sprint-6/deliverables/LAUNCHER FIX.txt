@@ -1,0 +1,14 @@
+SPRINT 6 SHARED WINDOWS LAUNCHER FIX
+
+CareerUp.exe is now a small Git-tracked bootstrap. It no longer requires jpackage's adjacent runtime folder.
+Start CareerUp.cmd, Rebuild CareerUp.cmd and Pull Latest and Run.cmd all use this same corrected executable.
+It checks bundled/private Java, the earlier Sprint 4 runtime, JAVA_HOME, IntelliJ .jdks, PATH and usual installed Java directories. Java must be 21 or newer.
+If none is found, it downloads the official Amazon Corretto 21 Windows x64 ZIP and its published SHA256, checks the archive, and installs privately under .local/tools. No administrator access, registry or PATH changes are made.
+The existing Java launcher downloads/checks the pinned MySQL 8.4 ZIP when it is absent. Existing .local database files are never reset by this patch.
+
+First setup can need internet, download space and permission to run local executables. Offline use works after dependencies are installed. A corporate block is reported rather than bypassed.
+Log files: .local/bootstrap.log and .local/launcher.log.
+IntelliJ database connection: launch this copy first, then use .local/IntelliJ MySQL Connection.txt. Old saved Sprint 4/5 connections are separate.
+
+Push the small CareerUp.exe, .gitignore, launcher/src/CareerUpBootstrap.cs and scripts/build_native_launcher.py. Do not push runtime, tools, .local, databases or credentials.
+Teammates pull the fix and use Team Tools/Start CareerUp.cmd. No runtime-folder copying is needed.
