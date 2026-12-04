@@ -209,8 +209,8 @@ public class CareerUpLauncher {
     try (ZipInputStream zip = new ZipInputStream(Files.newInputStream(archive))) {
       ZipEntry entry;
       while ((entry=zip.getNextEntry()) != null) {
-        Path destination=stage.resolve(entry.getName()).normalize();
-        if (!destination.startsWith(stage)) throw new IOException("Unsafe archive entry was rejected.");
+        Path destination=stage.toAbsolutePath().normalize().resolve(entry.getName()).normalize();
+        if (!destination.startsWith(stage.toAbsolutePath().normalize())) throw new IOException("Unsafe archive entry was rejected: " + entry.getName());
         if (entry.isDirectory()) Files.createDirectories(destination); else { Files.createDirectories(destination.getParent()); Files.copy(zip,destination,StandardCopyOption.REPLACE_EXISTING); }
       }
     }
