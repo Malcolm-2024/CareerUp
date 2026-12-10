@@ -32,7 +32,7 @@ CareerUp includes five primary user roles:
 - Programming Language: Java, HTML/CSS, Javascript
 - Framework: Spring Boot (Backend), React (Frontend) 
 - Database: mySql
-- Development Environment / IDE: Intellij and Visual Studio
+- Development Environment / IDE: Intellij
 - Testing Framework / Mechanism: JUnit (Backend), Jest (Frontend)
 - Version Control: Git
 - app mokup : figma
@@ -50,14 +50,14 @@ CareerUp/
 - Clone the CareerUp repository to your computer.
 - Pull the latest version of the repository before making changes.
 - Open the backend project using IntelliJ IDEA.
-- Open the frontend project using Visual Studio Code.
+- Open the frontend project using IntelliJ IDEA.
 - Run the Spring Boot backend and React frontend from their development environments.
 
 ## Selected Technology
 - Programming Language: Java, HTML/CSS, Javascript
 - Framework: Spring Boot (Backend), React (Frontend)
 - Database: mySql
-- Development Environment / IDE: Intellij and Visual Studio
+- Development Environment / IDE: Intellij
 - Testing Framework / Mechanism: JUnit (Backend), Jest (Frontend)
 <<<<<<< HEAD
 
